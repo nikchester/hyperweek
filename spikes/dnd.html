@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Hyperweek DnD spike</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        color-scheme: light dark;
+        max-width: 40rem;
+        margin: 0 auto;
+        padding: 12px;
+        line-height: 1.4;
+      }
+      li {
+        margin: 4px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Drag-and-drop spike (#5)</h1>
+    <p>
+      The same board (3 columns × 30 cards, each column is a scroll container) in three
+      implementations. Open each one and go through the checklist. Full instructions and the result
+      table: <code>docs/spikes/dnd.md</code> in the repository.
+    </p>
+    <ul>
+      <li><a href="./dnd-kit.html">A. @dnd-kit/core</a></li>
+      <li><a href="./dnd-pangea.html">B. @hello-pangea/dnd</a></li>
+      <li><a href="./dnd-pointer.html">C. Own pointer-events module</a></li>
+    </ul>
+    <h2>Checklist per variant</h2>
+    <ol>
+      <li>Swipe quickly over cards: the column and the page scroll; no drag starts.</li>
+      <li>Long-press a card, then drag: the drag starts and the page does not scroll under the finger.</li>
+      <li>Hold a card near the bottom or top edge of a column: the column auto-scrolls.</li>
+      <li>Drop a card into another column at a chosen position.</li>
+      <li>Reorder a card inside one column.</li>
+      <li>Cancel: press Esc (keyboard) or drop outside the board. The card returns.</li>
+      <li>Keyboard: Tab to a card, Space, arrows, Space. The card moves.</li>
+      <li>Long-press on iPhone: no text selection, no callout/magnifier menu.</li>
+    </ol>
+    <p>The event log at the bottom of each page shows start / drop / cancel.</p>
+  </body>
+</html>
