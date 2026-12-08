@@ -1,0 +1,167 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  padding: 8px;
+}
+
+.top h1 {
+  font-size: 1.1rem;
+  margin: 0 0 4px;
+}
+
+.top nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 0.9rem;
+}
+
+.top nav a[aria-current='page'] {
+  font-weight: 700;
+}
+
+.meta {
+  font-size: 0.8rem;
+  opacity: 0.75;
+  margin: 4px 0 8px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid #8884;
+  border-radius: 6px;
+  background: #8881;
+}
+
+.column h2 {
+  font-size: 0.85rem;
+  margin: 0;
+  padding: 6px;
+}
+
+/* The scroll container under test: auto-scroll must work inside it. */
+.list {
+  height: 60vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.list.over,
+.list[data-over] {
+  background: #4a90e222;
+}
+
+.card {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 4px;
+  padding: 10px 6px;
+  border: 1px solid #8886;
+  border-radius: 4px;
+  background: Canvas;
+  color: CanvasText;
+  font: inherit;
+  font-size: 0.85rem;
+  text-align: left;
+  /* No iOS text selection / callout on long press (acceptance item). */
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: manipulation;
+  cursor: grab;
+}
+
+.card:focus-visible {
+  outline: 2px solid #4a90e2;
+  outline-offset: 1px;
+}
+
+.card.dragging {
+  opacity: 0.4;
+}
+
+.card.lifted {
+  outline: 2px dashed #e2a04a;
+}
+
+.ghost {
+  position: fixed;
+  z-index: 10;
+  pointer-events: none;
+  opacity: 0.9;
+  box-shadow: 0 4px 12px #0005;
+  cursor: grabbing;
+}
+
+.drop-line {
+  height: 3px;
+  border-radius: 2px;
+  background: #4a90e2;
+}
+
+.floating {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 11;
+  pointer-events: none;
+}
+
+html.dnd-active,
+html.dnd-active * {
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grabbing;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.log {
+  margin-top: 12px;
+  font-size: 0.75rem;
+}
+
+.log h2 {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.log ol {
+  margin: 4px 0;
+  padding-left: 1.2em;
+  max-height: 30vh;
+  overflow-y: auto;
+}
+
+.log time {
+  opacity: 0.6;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
