@@ -1,0 +1,16 @@
+{
+  "id": "/spikes/apis.html",
+  "name": "Hyperweek API spike",
+  "short_name": "HW APIs",
+  "description": "Stage 0 browser API checks (#7). Not the app.",
+  "start_url": "/spikes/apis.html",
+  "scope": "/spikes/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4a90e2",
+  "icons": [
+    { "src": "/spikes/apis-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/spikes/apis-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/spikes/apis-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

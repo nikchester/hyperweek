@@ -1,0 +1,92 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color-scheme: light dark;
+}
+
+body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 12px;
+  line-height: 1.4;
+}
+
+h1 {
+  font-size: 1.2rem;
+}
+
+h2 {
+  font-size: 1rem;
+}
+
+h3 {
+  font-size: 0.95rem;
+  margin: 0 0 4px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 8px;
+  font-size: 0.8rem;
+}
+
+dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.note,
+.how,
+.info {
+  font-size: 0.85rem;
+}
+
+.how {
+  opacity: 0.75;
+  margin: 0 0 6px;
+}
+
+.check {
+  border: 1px solid #8886;
+  border-radius: 6px;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+button {
+  font: inherit;
+  padding: 8px 12px;
+}
+
+.status {
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  margin: 6px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.status[data-status='pass'] {
+  color: #1a7f37;
+}
+
+.status[data-status='fail'] {
+  color: #cf222e;
+}
+
+.status[data-status='unsupported'] {
+  color: #9a6700;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 6px;
+  font-family: ui-monospace, monospace;
+  font-size: 0.75rem;
+}
